@@ -93,7 +93,8 @@ class LoanApplicationServiceTest {
 
     @BeforeEach
     void setUp() {
-        when(loanApplicationRepository.save(any(LoanApplication.class))).thenAnswer(invocation -> invocation.getArgument(0));
+        lenient().when(loanApplicationRepository.save(any(LoanApplication.class)))
+                .thenAnswer(invocation -> invocation.getArgument(0));
     }
 
     @Test
