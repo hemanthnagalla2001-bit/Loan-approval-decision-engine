@@ -1,0 +1,33 @@
+# Build output
+target/
+backend/target/
+*.class
+
+# Logs
+*.log
+logs/
+
+# Environment and local config
+.env
+.env.*
+application-local.properties
+application-local.yml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Docker volumes
+oracle-data/
